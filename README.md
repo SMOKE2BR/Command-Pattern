@@ -4,6 +4,13 @@ Este projeto demonstra o uso do **padrão de projeto Command** em Java, aplicado
 
 ## 📌 Estrutura
 
+
+  ***DIAGRAMA DE CLASSES***
+
+<img width="3476" height="2399" alt="603072603-6eee3053-001c-41aa-94a6-148494b1f6b5" src="https://github.com/user-attachments/assets/5572dcb4-46ca-4623-886b-6ac5051a8081" />
+  
+
+
 - **Interface**
   - `Comando` → define os métodos `executar` e `desfazer`.
 
